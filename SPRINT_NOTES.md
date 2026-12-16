@@ -1,5 +1,7 @@
 # Sprint 1 — Learnly+
-
+## Historique
+- Création des notes du Sprint 1 sur la branche feature/sprint-notes.
+  
 ## Objectif du Sprint
 
 Permettre à un étudiant de rejoindre Learnly+, de créer son espace personnel, de présenter ses compétences et de trouver un autre étudiant susceptible de lui apporter une aide scolaire.
