@@ -55,7 +55,7 @@ Ces statuts représentent l'état affiché dans Jira au moment de la consultatio
 
 Dépôt : https://github.com/Chelsea-Melodie/Learnly-
 
-Pull Request initiale : https://github.com/Chelsea-Melodie/Learnly-/pull/1
+Pull Request : https://github.com/Chelsea-Melodie/Learnly-/pull/2
 
 Ticket Jira principal : SCRUM-3.
 
