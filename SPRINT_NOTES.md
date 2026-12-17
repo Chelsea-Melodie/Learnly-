@@ -33,7 +33,7 @@ Les responsabilités ont été réparties entre les membres de l'équipe afin de
 
 L'équipe a également identifié les points de vigilance liés à la création des profils et à l'envoi des demandes de tutorat.
 
-## 5. Suivi du Sprint:
+## 5. Suivi du Sprint
 
 D'après le tableau Jira consulté :
 
@@ -55,7 +55,7 @@ Ces statuts représentent l'état affiché dans Jira au moment de la consultatio
 
 Dépôt : https://github.com/Chelsea-Melodie/Learnly-
 
-Pull Request initiale : https://github.com/Chelsea-Melodie/Learnly-/pull/1
+Pull Request : https://github.com/Chelsea-Melodie/Learnly-/pull/2
 
 Ticket Jira principal : SCRUM-3.
 
