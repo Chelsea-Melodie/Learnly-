@@ -59,5 +59,24 @@ Pour contribuer au projet :
 5. Vérifier les modifications avant leur proposition d'intégration.
 6. Faire relire les changements par un autre membre de l'équipe.
 7. Mettre à jour la documentation lorsque des modifications sont apportées au projet.
+   ## 8. Organisation de l'équipe et du Sprint 1
+
+### Composition de l'équipe
+
+- Chelsea Tchoumbe
+- Céleste Mbogoum
+- Omaty Divine
+
+### Objectif du Sprint 1
+
+Permettre aux étudiants de créer un compte sur Learnly+, de se connecter à la plateforme et de gérer leur profil utilisateur afin de commencer à utiliser les services proposés.
+
+### User Stories sélectionnées
+
+- SCRUM-1 : Création d'un compte.
+- SCRUM-2 : Connexion à la plateforme.
+- SCRUM-3 : Gestion du profil utilisateur.
+
+**Projet Jira :** https://mapada.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog
 
 Toute contribution doit respecter les besoins fonctionnels et les décisions validées par l'équipe.
