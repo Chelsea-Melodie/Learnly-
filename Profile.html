@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon profil de compétences - Learnly+</title>
+</head>
+<body>
+    <header>
+        <h1>Learnly+</h1>
+        <h2>Mon dossier de compétences</h2>
+        <p>Partage tes connaissances et trouve de l'aide auprès d'autres étudiants.</p>
+    </header>
+
+    <main>
+        <form>
+            <fieldset>
+                <legend>Mes matières maîtrisées</legend>
+
+                <label for="competences">Quelles matières maîtrises-tu ?</label>
+                <input
+                    type="text"
+                    id="competences"
+                    name="competences"
+                    placeholder="Exemple : Java, Python, Mathématiques"
+                    required
+                >
+            </fieldset>
+
+            <fieldset>
+                <legend>Mes besoins d'aide</legend>
+
+                <label for="besoins">Dans quelles matières souhaites-tu de l'aide ?</label>
+                <input
+                    type="text"
+                    id="besoins"
+                    name="besoins"
+                    placeholder="Exemple : SQL, Anglais"
+                    required
+                >
+            </fieldset>
+
+            <button type="submit">Enregistrer mon profil</button>
+        </form>
+    </main>
+</body>
+</html>
